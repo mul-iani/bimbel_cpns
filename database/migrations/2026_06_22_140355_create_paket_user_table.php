@@ -26,11 +26,6 @@ return new class extends Migration
                 'aktif',
                 'nonaktif' 
                 ])->default('aktif'); 
-                
-            $table->date('tanggal_aktif') 
-                    ->nullable(); 
-                    $table->date('tanggal_berakhir') 
-                    ->nullable();
             
             $table->date('tanggal_aktif')->nullable();
 
